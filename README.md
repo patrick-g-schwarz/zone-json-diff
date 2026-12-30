@@ -1,0 +1,1 @@
+Fetches two DNS zone JSON endpoints over HTTP, compares record sets, and prints a Markdown diff table stamped strictly in UTC.
