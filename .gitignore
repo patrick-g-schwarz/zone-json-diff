@@ -1,0 +1,8 @@
+__pycache__/
+.direnv/
+.DS_Store
+*.swp
+*.tmp
+coverage/
+dist/
+node_modules/
